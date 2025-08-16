@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache/
+nosetests.xml
+coverage.xml
+*.cover
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Data files (opsional, tergantung ukuran)
+data/raw/*.csv
+
+# Model files (opsional, tergantung ukuran)
+models/*.joblib
+models/*.model
+notebooks/models/*.h5
